@@ -2,7 +2,7 @@
 
 Send transactional email OTPs using the OTP Mail API (Demo tier: 150 OTPs/month).
 
-- **Dashboard & Docs:** https://egoistx.netlify.app
+- **Dashboard & Docs:** https://otp-service-j2mi.onrender.com/
 - **Endpoint:** `POST https://otp-service-j2mi.onrender.com/api/v1/otp/send`
 - **Auth Header:** `x-api-key: <your_api_key>`
 
